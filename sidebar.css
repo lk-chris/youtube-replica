@@ -1,0 +1,42 @@
+.sidebar{
+   width: 75px;
+   top: 55px;
+   bottom: 0px;
+   left: 0px;
+   background-color: white;
+   position: fixed;
+   z-index: 60;
+}
+.sidebar-link{
+    height: 76px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 110;
+}
+.sidebar-link:hover{
+     background-color: lightgrey;
+}
+.sidebar-link div{
+    font-family: Roboto, Arial;
+    font-size: 11px;
+}
+.home-icon{
+    height: 28px;
+}
+.explore-icon{
+    height: 28px;
+}
+.subscription-icon{
+    height: 28px;
+}
+.originals-icon{
+    height: 28px;
+}
+.youtube-music-icon{
+    height: 28px;
+}
+.library-icon{
+    height: 28px;
+}
